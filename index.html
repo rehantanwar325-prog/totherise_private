@@ -2,66 +2,31 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <!-- SEO Fundamentals -->
-    <title>Totherise | Web Development · AI Automation · Digital Marketing</title>
-    <meta name="description" content="Totherise — Expert Web Development, AI Automation & Digital Marketing solutions to accelerate your business growth. Elevate your brand with cutting-edge technology." />
-    <meta name="keywords" content="web development, ai automation, digital marketing, custom software, totherise, business growth, technology solutions" />
-    <meta name="author" content="Totherise" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://totherise.in/" />
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://totherise.in/" />
-    <meta property="og:title" content="Totherise | Web Development · AI Automation · Digital Marketing" />
-    <meta property="og:description" content="Transform your business with expert web development, AI automation, and strategic digital marketing." />
-    <meta property="og:image" content="https://totherise.in/totherise-logo.png" />
-    <meta property="og:site_name" content="Totherise" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://totherise.in/" />
-    <meta name="twitter:title" content="Totherise | Web Development · AI Automation · Digital Marketing" />
-    <meta name="twitter:description" content="Transform your business with expert web development, AI automation, and strategic digital marketing." />
-    <meta name="twitter:image" content="https://totherise.in/totherise-logo.png" />
-
-    <!-- Microsoft / Pinterest / Others -->
     <meta name="theme-color" content="#7c3aed" />
     <meta name="msapplication-TileColor" content="#7c3aed" />
 
-    <!-- Google Fonts -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-    <!-- Structured Data (Schema.org) -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Totherise",
-        "url": "https://totherise.in/",
-        "logo": "https://totherise.in/totherise-logo.png",
-        "description": "Expert Web Development, AI Automation & Digital Marketing solutions.",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-7851039925",
-          "contactType": "sales",
-          "areaServed": "Global",
-          "availableLanguage": "en"
-        },
-        "sameAs": [
-          "https://twitter.com/totherise",
-          "https://linkedin.com/company/totherise"
-        ]
-      }
-    </script>
+    <!-- Static hero background so first paint never waits for JavaScript -->
+    <link rel="preload" as="image" href="/bg-3d.jpg" />
+
+    <!--app-head-->
+    <noscript>
+      <style>
+        .reveal, .reveal-left, .reveal-right, .reveal-scale { opacity: 1 !important; transform: none !important; }
+      </style>
+    </noscript>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

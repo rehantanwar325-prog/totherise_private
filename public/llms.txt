@@ -1,0 +1,32 @@
+# Totherise
+
+> Totherise is a digital agency in Sikar, Rajasthan, India. We build websites, mobile apps, AI automation, custom software and digital marketing that help businesses grow.
+
+## Contact
+
+- Website: https://totherise.in/
+- Email: rehantanwar325@gmail.com
+- Phone: +91 7851039925
+- Location: Sikar, Rajasthan, India
+- LinkedIn: https://www.linkedin.com/company/totherise
+
+## Services
+
+- [Web Development](https://totherise.in/services/web-development/): Custom websites, e-commerce stores, web apps, CMS and API integrations using React, Next.js, Node.js and Shopify.
+- [AI Automation](https://totherise.in/services/ai-automation/): AI chatbots, workflow automation, custom AI integrations and reporting automation using OpenAI, Claude AI, Make.com, Python and Node.js.
+- [Digital Marketing](https://totherise.in/services/digital-marketing/): SEO, content strategy, social media, local SEO, Google Ads and Meta Ads.
+- [App Development](https://totherise.in/services/app-development/): iOS and Android apps with React Native and Flutter, backend APIs and cloud integration.
+- [Custom Software](https://totherise.in/services/custom-software/): Enterprise ERP, SaaS products, desktop apps, internal tools and legacy migration.
+
+## Company
+
+- [About Totherise](https://totherise.in/about/)
+- [Contact Totherise](https://totherise.in/contact/)
+- [Web Development Company in Sikar](https://totherise.in/web-development-company-sikar/)
+
+## How we work
+
+1. Discovery: understand business goals, audience and challenges.
+2. Strategy: choose the right technology, marketing channels and automation workflows.
+3. Development: build, integrate and deploy with clean, scalable code.
+4. Launch and Grow: launch, monitor performance, optimise and support.

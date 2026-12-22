@@ -1,37 +1,16 @@
 import { useState } from 'react';
 import { Globe, Bot, TrendingUp, Smartphone, Laptop } from 'lucide-react';
-const services = [
-    {
-        icon: <Globe size={40} />,
-        title: 'Web Development',
-        description: 'Custom websites, modern web apps, e-commerce stores, and CMS solutions built with cutting-edge technologies.',
-        features: ['React & Next.js', 'E-Commerce', 'Progressive Web Apps', 'API Integration'],
-    },
-    {
-        icon: <Bot size={40} />,
-        title: 'AI Automation',
-        description: 'Intelligent chatbots, workflow automation, and AI-powered integrations that save hours of manual work.',
-        features: ['AI Chatbots', 'Workflow Automation', 'Data Analytics', 'Custom AI Models'],
-    },
-    {
-        icon: <TrendingUp size={40} />,
-        title: 'Digital Marketing',
-        description: 'Data-driven SEO, social media campaigns, PPC advertising, and content strategies that drive real results.',
-        features: ['SEO Optimization', 'Social Media', 'PPC Campaigns', 'Content Strategy'],
-    },
-    {
-        icon: <Smartphone size={40} />,
-        title: 'App Development',
-        description: 'High-performance iOS and Android applications with seamless user experiences and robust backend systems.',
-        features: ['iOS & Android', 'React Native', 'Flutter', 'Cloud Integration'],
-    },
-    {
-        icon: <Laptop size={40} />,
-        title: 'Custom Software',
-        description: 'Tailor-made software solutions designed to solve unique business challenges and streamline complex operations.',
-        features: ['Enterprise ERP', 'SaaS Development', 'Desktop Apps', 'Legacy Migration'],
-    },
-];
+import { SERVICES_WITH_PATHS } from '../content/services.js';
+
+const iconMap = {
+    globe: <Globe size={40} />,
+    bot: <Bot size={40} />,
+    trending: <TrendingUp size={40} />,
+    smartphone: <Smartphone size={40} />,
+    laptop: <Laptop size={40} />,
+};
+
+const services = SERVICES_WITH_PATHS;
 
 export default function Services() {
   const [tiltStates, setTiltStates] = useState({});
@@ -74,7 +53,7 @@ export default function Services() {
         <div className="svcs__grid">
           {services.map((s, idx) => (
             <div 
-              key={s.title} 
+              key={s.slug} 
               className={`svcs__card reveal-scale delay-${idx + 1}`}
               onMouseMove={(e) => handleMouseMove(idx, e)}
               onMouseLeave={() => handleMouseLeave(idx)}
@@ -84,16 +63,16 @@ export default function Services() {
                   : 'perspective(1000px) rotateX(0deg) rotateY(0deg)'
               }}
             >
-              <div className="svcs__card-icon">{s.icon}</div>
+              <div className="svcs__card-icon">{iconMap[s.icon]}</div>
               <h3 className="svcs__card-title">{s.title}</h3>
-              <p className="svcs__card-desc">{s.description}</p>
+              <p className="svcs__card-desc">{s.cardDescription}</p>
               <div className="svcs__tags">
                 {s.features.map((t) => (
                   <span key={t} className="svcs__tag">{t}</span>
                 ))}
               </div>
-              <a href="#contact" className="svcs__link">
-                Learn More <span className="svcs__link-arrow">→</span>
+              <a href={s.path} className="svcs__link" aria-label={`Learn more about ${s.title}`}>
+                Learn More <span className="svcs__link-arrow" aria-hidden="true">&rarr;</span>
               </a>
             </div>
           ))}

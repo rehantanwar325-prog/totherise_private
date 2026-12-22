@@ -1,21 +1,22 @@
 # Totherise
 
-Agency website for **Totherise** - web development, AI automation and digital marketing services.
+Agency website for **Totherise** - web development, AI automation, digital marketing, app development and custom software.
 
-- Live: https://totheriseprivate.vercel.app
+- Live: https://totherise.in
+- Also available at: https://totheriseprivate.vercel.app
 
 ## Tech stack
 
 - React 19 + Vite
-- Tailwind CSS
-- Framer Motion
+- Three.js for the desktop background (lazy-loaded after first paint)
+- Static pre-rendering for SEO using `react-dom/server` and a small Vite script
 
 ## Getting started
 
 ```bash
 npm install
 npm run dev
-npm run build
+npm run build     # builds the client and pre-renders every route into dist/
 npm run preview
 npm run lint
 ```
@@ -23,10 +24,23 @@ npm run lint
 ## Structure
 
 ```
-src/     pages, sections and styles
-public/  static assets
-dist/    last production build (generated)
+index.html               base template with SEO markers
+scripts/prerender.mjs    renders each route to static HTML + sitemap.xml + robots.txt
+scripts/generate_assets.py  regenerates favicons and og-image.png from the logo (Python + Pillow)
+src/content/             site facts and all service copy
+src/seo/routes.js        per-page metadata, canonical URLs and JSON-LD schema
+src/pages/               service, about, contact, Sikar local and 404 pages
+src/components/          shared sections and effects
+public/                  static assets, verification file, llms.txt
+dist/                    generated build (do not edit by hand)
 ```
+
+## Adding a page
+
+1. Add page copy in `src/content/` or the relevant file in `src/pages/`.
+2. Register its title, description, breadcrumbs and schema in `src/seo/routes.js`.
+3. Map the route to a page component in `src/App.jsx`.
+4. Run `npm run build` and confirm the new route appears in `dist/sitemap.xml`.
 
 ## Author
 

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Mail, Phone, MapPin, Check, ArrowRight } from 'lucide-react';
 
-export default function Contact() {
+export default function Contact({ asPage = false }) {
   const [form, setForm] = useState({ name: '', email: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
   const [sending, setSending] = useState(false);
@@ -63,18 +63,24 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="ctc">
+    <section id="contact" className={`ctc ${asPage ? 'ctc--page' : ''}`}>
       <div className="container ctc__inner">
-        <div className="ctc__header reveal">
-          <div className="section-badge" style={{ margin: '0 auto 24px' }}>
+        <div className="ctc__header">
+          <div className="section-badge ctc__eyebrow">
             <span className="section-badge-dot" />
-            Contact Us
+            {asPage ? 'Contact Totherise' : 'Contact Us'}
           </div>
-          <h2 className="section-title section-title--dark" style={{ textAlign: 'center' }}>
-            Let's Build Something <span className="text-gradient">Great</span>
-          </h2>
+          {asPage ? (
+            <h1 className="section-title section-title--dark" style={{ textAlign: 'center' }}>
+              Let&apos;s Build Something <span className="text-gradient">Great</span>
+            </h1>
+          ) : (
+            <h2 className="section-title section-title--dark" style={{ textAlign: 'center' }}>
+              Let&apos;s Build Something <span className="text-gradient">Great</span>
+            </h2>
+          )}
           <p className="section-subtitle section-subtitle--dark" style={{ textAlign: 'center', margin: '0 auto' }}>
-            Have a project in mind? Reach out and we'll get back to you within 24 hours.
+            Have a project in mind? Reach out and we&apos;ll get back to you within 24 hours.
           </p>
         </div>
 
@@ -94,14 +100,16 @@ export default function Contact() {
               <label className="ctc__label" htmlFor="name">Full Name</label>
               <input
                 type="text" id="name" name="name" className="ctc__input"
-                placeholder="John Doe" value={form.name} onChange={handleChange} required
+                placeholder="John Doe" value={form.name} onChange={handleChange}
+                autoComplete="name" required
               />
             </div>
             <div className="ctc__field">
               <label className="ctc__label" htmlFor="email">Email</label>
               <input
                 type="email" id="email" name="email" className="ctc__input"
-                placeholder="john@example.com" value={form.email} onChange={handleChange} required
+                placeholder="john@example.com" value={form.email} onChange={handleChange}
+                autoComplete="email" required
               />
             </div>
             <div className="ctc__field">
@@ -157,6 +165,22 @@ export default function Contact() {
             ))}
           </div>
         </div>
+
+        {asPage && (
+          <div className="ctc__next">
+            <h2>What happens after you send a message?</h2>
+            <p>
+              We read every enquiry and reply within 24 hours, usually with a few focused questions and a suggested next
+              step. If your project is a good fit, we arrange a discovery conversation to understand your goals, then
+              send a written scope with deliverables, timeline and pricing.
+            </p>
+            <p>
+              It helps if you mention what you want to build or improve, any existing website or tools you use, your
+              rough timeline and a budget range if you have one. If you are not sure yet, that is completely fine. Tell
+              us the problem and we will help you frame it.
+            </p>
+          </div>
+        )}
       </div>
 
       <style>{`

@@ -1,13 +1,15 @@
-import { Instagram, Linkedin, TwitterX } from './SocialIcons';
+import { Linkedin } from './SocialIcons';
+import { SERVICES_WITH_PATHS } from '../content/services.js';
 const quickLinks = [
-  { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
-  { label: 'Process', href: '#process' },
-  { label: 'About Us', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', href: '/' },
+  { label: 'About Us', href: '/about/' },
+  { label: 'Services', href: '/#services' },
+  { label: 'Process', href: '/#process' },
+  { label: 'Contact', href: '/contact/' },
+  { label: 'Web Development in Sikar', href: '/web-development-company-sikar/' },
 ];
 
-const serviceLinks = ['Web Development', 'AI Automation', 'Digital Marketing', 'App Development', 'Custom Software'];
+const serviceLinks = SERVICES_WITH_PATHS;
 
 export default function Footer() {
   return (
@@ -15,7 +17,7 @@ export default function Footer() {
       <div className="container ftr__inner">
         <div className="ftr__grid reveal">
           <div className="ftr__brand">
-            <a href="#home" className="ftr__logo" aria-label="Totherise Home">
+            <a href="/" className="ftr__logo" aria-label="Totherise Home">
               <svg className="ftr__logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <rect x="2" y="2" width="28" height="28" rx="6" fill="url(#ftrGrad)" />
                 <path d="M10 22V12h3v10h-3zM14 22V9h3v13h-3zM18 22V14h3v8h-3zM22 22V11h3v11h-3z" fill="white" opacity="0.95"/>
@@ -27,9 +29,15 @@ export default function Footer() {
               Building the future of digital — one project at a time. Websites, AI, and marketing that drive results.
             </p>
             <div className="ftr__social">
-              <a href="#" className="ftr__social-link" aria-label="Twitter"><TwitterX size={18} /></a>
-              <a href="#" className="ftr__social-link" aria-label="LinkedIn"><Linkedin size={18} /></a>
-              <a href="#" className="ftr__social-link" aria-label="Instagram"><Instagram size={18} /></a>
+              <a
+                href="https://www.linkedin.com/company/totherise"
+                className="ftr__social-link"
+                aria-label="Totherise on LinkedIn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Linkedin size={18} />
+              </a>
             </div>
           </div>
 
@@ -46,7 +54,7 @@ export default function Footer() {
             <h4 className="ftr__col-title">Services</h4>
             <ul>
               {serviceLinks.map((s) => (
-                <li key={s}><a href="#services" className="ftr__link">{s}</a></li>
+                <li key={s.slug}><a href={s.path} className="ftr__link">{s.title}</a></li>
               ))}
             </ul>
           </div>

@@ -2,16 +2,21 @@ import { useState, useEffect } from 'react';
 import { Phone } from 'lucide-react';
 
 const navLinks = [
-  { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
-  { label: 'Process', href: '#process' },
-  { label: 'About Us', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', href: '/', match: '/' },
+  { label: 'Services', href: '/#services', match: '/services' },
+  { label: 'Process', href: '/#process' },
+  { label: 'About Us', href: '/about/', match: '/about' },
+  { label: 'Contact', href: '/contact/', match: '/contact' },
 ];
 
-export default function Navbar() {
+export default function Navbar({ currentPath = '/' }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+
+  const isActive = (link) => {
+    if (!link.match) return false;
+    return currentPath === link.match || (link.match === '/services' && currentPath.startsWith('/services/'));
+  };
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 50);
@@ -20,9 +25,9 @@ export default function Navbar() {
   }, []);
 
   return (
-    <nav className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
+    <nav className={`nav ${scrolled ? 'nav--scrolled' : ''}`} aria-label="Main navigation">
       <div className="nav__inner">
-        <a href="#home" className="nav__logo" aria-label="Totherise Home">
+        <a href="/" className="nav__logo" aria-label="Totherise Home">
           <svg className="nav__logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <rect x="2" y="2" width="28" height="28" rx="6" fill="url(#navGrad)" />
             <path d="M10 22V12h3v10h-3zM14 22V9h3v13h-3zM18 22V14h3v8h-3zM22 22V11h3v11h-3z" fill="white" opacity="0.95"/>
@@ -34,7 +39,12 @@ export default function Navbar() {
         <ul className={`nav__links ${menuOpen ? 'nav__links--open' : ''}`}>
           {navLinks.map((link) => (
             <li key={link.href}>
-              <a href={link.href} className="nav__link" onClick={() => setMenuOpen(false)}>
+              <a
+                href={link.href}
+                className={`nav__link ${isActive(link) ? 'nav__link--active' : ''}`}
+                aria-current={isActive(link) ? 'page' : undefined}
+                onClick={() => setMenuOpen(false)}
+              >
                 {link.label}
               </a>
             </li>
@@ -45,18 +55,18 @@ export default function Navbar() {
             </a>
           </li>
           <li className="nav__mobile-cta">
-            <a href="#contact" className="btn-primary" onClick={() => setMenuOpen(false)}>
-              Let's Talk
+            <a href="/contact/" className="btn-primary" onClick={() => setMenuOpen(false)}>
+              Let&apos;s Talk
             </a>
           </li>
         </ul>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }} className="nav__desktop-actions">
-          <a href="tel:+917851039925" style={{ color: 'var(--text-white)', fontWeight: '600', fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '8px' }} className="nav__desktop-phone">
+          <a href="tel:+917851039925" className="nav__desktop-phone">
             <Phone size={18} /> +91 7851039925
           </a>
-          <a href="#contact" className="btn-primary nav__desktop-cta">
-            Let's Talk
+          <a href="/contact/" className="btn-primary nav__desktop-cta">
+            Let&apos;s Talk
           </a>
         </div>
 
@@ -121,9 +131,18 @@ export default function Navbar() {
           color: var(--text-light-muted);
           transition: var(--transition-smooth);
         }
-        .nav__link:hover {
+        .nav__link:hover,
+        .nav__link--active {
           color: var(--text-white);
           text-shadow: 0 0 10px rgba(255,255,255,0.3);
+        }
+        .nav__desktop-phone {
+          color: var(--text-white);
+          font-weight: 600;
+          font-size: 0.9rem;
+          display: flex;
+          align-items: center;
+          gap: 8px;
         }
         .nav__desktop-cta {
           padding: 10px 22px;

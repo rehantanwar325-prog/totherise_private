@@ -34,21 +34,26 @@ export default function Hero() {
             >
 
 
-                <h1 className="hero__title reveal delay-1">
+                <div className="section-badge hero__eyebrow">
+                    <span className="section-badge-dot" />
+                    Web Development &bull; AI Automation &bull; Digital Marketing
+                </div>
+
+                <h1 className="hero__title">
                     Transform Your Business<br />
                     To The <span className="text-gradient">Next Digital Level</span>
                 </h1>
 
-                <p className="hero__subtitle reveal delay-2">
+                <p className="hero__subtitle">
                     Custom websites, mobile apps, AI automation, and tailored software
                     solutions for businesses ready to grow and scale fast.
                 </p>
 
-                <div className="hero__actions reveal delay-3">
+                <div className="hero__actions">
                     <a href="#services" className="btn-primary">
                         Explore Services
                     </a>
-                    <a href="#contact" className="btn-secondary">
+                    <a href="/contact/" className="btn-secondary">
                         Book a Call
                     </a>
                 </div>
