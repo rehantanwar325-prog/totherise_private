@@ -18,9 +18,21 @@ try {
   const { render, headFor, getRoutes, getNotFoundRoute, getContentUpdated } =
     await server.ssrLoadModule('/src/entry-server.jsx');
 
-  const template = await fs.readFile(path.join(dist, 'index.html'), 'utf8');
+  let template = await fs.readFile(path.join(dist, 'index.html'), 'utf8');
   if (!template.includes('<!--app-head-->') || !template.includes('<!--app-html-->')) {
     throw new Error('Prerender markers are missing from dist/index.html');
+  }
+
+  // The site's CSS is small enough to inline into each page. That removes the
+  // last render-blocking stylesheet request and lets the hero paint immediately.
+  const cssLink = template.match(/<link\s+rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/);
+  if (cssLink) {
+    const cssFile = path.join(dist, cssLink[1].replace(/^\//, ''));
+    const css = await fs.readFile(cssFile, 'utf8');
+    template = template.replace(cssLink[0], () => `<style>${css}</style>`);
+  }
+  if (template.includes('rel="stylesheet"')) {
+    throw new Error('A render-blocking stylesheet link is still present in dist/index.html');
   }
 
   const buildPage = (url) => {
