@@ -1,7 +1,9 @@
 import { CheckCircle2 } from 'lucide-react';
 import PageHero from '../components/PageHero.jsx';
 import Process from '../components/Process.jsx';
+import InsightCard from '../components/InsightCard.jsx';
 import { serviceBySlug } from '../content/services.js';
+import { insightBySlug } from '../content/insights.js';
 
 const RELATED = {
   'web-development': ['ai-automation', 'digital-marketing', 'app-development'],
@@ -11,9 +13,20 @@ const RELATED = {
   'custom-software': ['ai-automation', 'web-development', 'app-development'],
 };
 
+const RELATED_INSIGHTS = {
+  'web-development': ['website-cost-sikar-small-business', 'local-seo-checklist-sikar-businesses'],
+  'ai-automation': ['ai-chatbots-small-business-guide', 'website-cost-sikar-small-business'],
+  'digital-marketing': ['local-seo-checklist-sikar-businesses', 'website-cost-sikar-small-business'],
+  'app-development': ['ai-chatbots-small-business-guide'],
+  'custom-software': ['ai-chatbots-small-business-guide'],
+};
+
 export default function ServicePage({ service }) {
   const related = (RELATED[service.slug] || [])
     .map((slug) => serviceBySlug(slug))
+    .filter(Boolean);
+  const relatedInsights = (RELATED_INSIGHTS[service.slug] || [])
+    .map((slug) => insightBySlug(slug))
     .filter(Boolean);
 
   return (
@@ -24,7 +37,7 @@ export default function ServicePage({ service }) {
         lead={service.lead}
         breadcrumbs={[
           { label: 'Home', path: '/' },
-          { label: 'Services', path: '/#services' },
+          { label: 'Services', path: '/services/' },
           { label: service.title },
         ]}
         actions={
@@ -182,6 +195,30 @@ export default function ServicePage({ service }) {
           </div>
         </div>
       </section>
+
+      {relatedInsights.length > 0 && (
+        <section className="pg-section pg-section--alt" id="related-insights">
+          <div className="container">
+            <div className="pg-section__header">
+              <div className="section-badge">
+                <span className="section-badge-dot" />
+                Helpful guides
+              </div>
+              <h2 className="section-title section-title--dark">
+                Read more about <span className="text-gradient">{service.title.toLowerCase()}</span>
+              </h2>
+            </div>
+            <div className="pg-related">
+              {relatedInsights.map((article) => (
+                <InsightCard key={article.slug} article={article} />
+              ))}
+            </div>
+            <p className="article-more">
+              <a className="pg-inline-link" href="/insights/">View all insights <span aria-hidden="true">&rarr;</span></a>
+            </p>
+          </div>
+        </section>
+      )}
 
       <section className="pg-cta-band">
         <div className="container">

@@ -49,6 +49,7 @@ export default function HomeFaq() {
               page that converts. Once the basics work, we help you improve what matters most.
             </p>
             <div className="home-why__links">
+              <a className="home-why__link" href="/services/">All services</a>
               <a className="home-why__link" href="/services/web-development/">Web development</a>
               <a className="home-why__link" href="/services/ai-automation/">AI automation</a>
               <a className="home-why__link" href="/services/digital-marketing/">Digital marketing</a>

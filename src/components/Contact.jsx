@@ -154,7 +154,7 @@ export default function Contact({ asPage = false }) {
               >
                 <span className="ctc__info-icon">{info.icon}</span>
                 <div>
-                  <h4 className="ctc__info-title">{info.title}</h4>
+                  <h2 className="ctc__info-title">{info.title}</h2>
                   {info.type === 'link' ? (
                     <a href={info.href} className="ctc__info-text" style={{ textDecoration: 'none' }}>{info.text}</a>
                   ) : (
@@ -178,6 +178,10 @@ export default function Contact({ asPage = false }) {
               It helps if you mention what you want to build or improve, any existing website or tools you use, your
               rough timeline and a budget range if you have one. If you are not sure yet, that is completely fine. Tell
               us the problem and we will help you frame it.
+            </p>
+            <p>
+              Want to explore first? See <a href="/services/">all our services</a> or read our{' '}
+              <a href="/insights/">practical guides on websites, AI and local SEO</a>.
             </p>
           </div>
         )}

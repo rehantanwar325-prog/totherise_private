@@ -12,11 +12,19 @@
 
 ## Services
 
+- [All Services](https://totherise.in/services/): Overview of Totherise's web development, AI automation, digital marketing, app development and custom software services.
 - [Web Development](https://totherise.in/services/web-development/): Custom websites, e-commerce stores, web apps, CMS and API integrations using React, Next.js, Node.js and Shopify.
 - [AI Automation](https://totherise.in/services/ai-automation/): AI chatbots, workflow automation, custom AI integrations and reporting automation using OpenAI, Claude AI, Make.com, Python and Node.js.
 - [Digital Marketing](https://totherise.in/services/digital-marketing/): SEO, content strategy, social media, local SEO, Google Ads and Meta Ads.
 - [App Development](https://totherise.in/services/app-development/): iOS and Android apps with React Native and Flutter, backend APIs and cloud integration.
 - [Custom Software](https://totherise.in/services/custom-software/): Enterprise ERP, SaaS products, desktop apps, internal tools and legacy migration.
+
+## Insights
+
+- [All Insights](https://totherise.in/insights/): Practical guides on websites, AI automation and local SEO for growing businesses.
+- [How Much Does a Website Cost for a Small Business in Sikar?](https://totherise.in/insights/website-cost-sikar-small-business/): What drives website cost, what a quote should include and how to compare proposals.
+- [AI Chatbots for Small Businesses](https://totherise.in/insights/ai-chatbots-small-business-guide/): Practical uses, human handover, preparation, measurement and common mistakes.
+- [Local SEO Checklist for Sikar and Rajasthan Businesses](https://totherise.in/insights/local-seo-checklist-sikar-businesses/): Google Business Profile, website basics, reviews, consistency and tracking.
 
 ## Company
 

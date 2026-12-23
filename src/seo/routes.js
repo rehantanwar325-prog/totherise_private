@@ -1,5 +1,6 @@
 import { SITE, pathForService } from '../content/site.js';
 import { SERVICES } from '../content/services.js';
+import { INSIGHTS, articleWordCount, articleReadingMinutes } from '../content/insights.js';
 
 export const CONTENT_UPDATED = '2026-12-23';
 export const HOME_TITLE = 'Totherise | Web Development, AI & Digital Marketing';
@@ -15,8 +16,22 @@ const serviceRoutes = SERVICES.map((service) => ({
   description: service.metaDescription,
   breadcrumbs: [
     { label: 'Home', path: '/' },
-    { label: 'Services', path: '/#services' },
+    { label: 'Services', path: '/services/' },
     { label: service.title },
+  ],
+}));
+
+const articleRoutes = INSIGHTS.map((article) => ({
+  path: article.path,
+  kind: 'article',
+  articleSlug: article.slug,
+  pageName: article.title,
+  title: article.metaTitle,
+  description: article.metaDescription,
+  breadcrumbs: [
+    { label: 'Home', path: '/' },
+    { label: 'Insights', path: '/insights/' },
+    { label: article.shortTitle || article.title },
   ],
 }));
 
@@ -29,7 +44,27 @@ export const ROUTES = [
     description: HOME_DESCRIPTION,
     breadcrumbs: [],
   },
+  {
+    path: '/services/',
+    kind: 'servicesHub',
+    pageName: 'Digital Services by Totherise',
+    title: 'Digital Services in Sikar | Web, AI & Marketing | Totherise',
+    // Raw HTML escapes "&" as &amp; for one extra byte; decoded length is 59.
+    description:
+      'Explore Totherise digital services: custom websites, AI automation, SEO and digital marketing, mobile apps and custom software for businesses in India.',
+    breadcrumbs: [{ label: 'Home', path: '/' }, { label: 'Services' }],
+  },
   ...serviceRoutes,
+  {
+    path: '/insights/',
+    kind: 'insights',
+    pageName: 'Totherise Insights: Practical Guides for Growing Businesses',
+    title: 'Insights on Web, AI & Digital Marketing | Totherise',
+    description:
+      'Practical guides for growing businesses: website costs, AI chatbots, local SEO and more, written in plain language by the Totherise team.',
+    breadcrumbs: [{ label: 'Home', path: '/' }, { label: 'Insights' }],
+  },
+  ...articleRoutes,
   {
     path: '/about/',
     kind: 'about',
@@ -55,7 +90,11 @@ export const ROUTES = [
     title: 'Web Development Company in Sikar | Totherise',
     description:
       'Based in Sikar, Rajasthan, Totherise builds fast, mobile-friendly websites, e-commerce stores and web apps for local businesses. Request a quote.',
-    breadcrumbs: [{ label: 'Home', path: '/' }, { label: 'Web Development in Sikar' }],
+    breadcrumbs: [
+      { label: 'Home', path: '/' },
+      { label: 'Services', path: '/services/' },
+      { label: 'Web Development in Sikar' },
+    ],
   },
 ];
 
@@ -204,7 +243,10 @@ export function buildSchema(route) {
 
   const pageTypes = {
     home: 'WebPage',
+    servicesHub: 'CollectionPage',
     service: 'WebPage',
+    insights: 'CollectionPage',
+    article: 'WebPage',
     about: 'AboutPage',
     contact: 'ContactPage',
     local: 'WebPage',
@@ -219,8 +261,11 @@ export function buildSchema(route) {
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': ORG_ID },
     inLanguage: SITE.language,
-    primaryImageOfPage: route.kind === 'home' ? { '@type': 'ImageObject', url: SITE.ogImage } : undefined,
+    primaryImageOfPage:
+      route.kind === 'home' || route.kind === 'article' ? { '@type': 'ImageObject', url: SITE.ogImage } : undefined,
   };
+  if (route.kind === 'servicesHub') webPage.mainEntity = { '@id': `${url}#services` };
+  if (route.kind === 'insights') webPage.mainEntity = { '@id': `${url}#articles` };
 
   const crumbs = crumbsNode(route, url);
   if (crumbs) {
@@ -228,6 +273,66 @@ export function buildSchema(route) {
     graph.push(crumbs);
   }
   graph.push(webPage);
+
+  if (route.kind === 'servicesHub') {
+    graph.push({
+      '@type': 'ItemList',
+      '@id': `${url}#services`,
+      name: 'Digital services by Totherise',
+      numberOfItems: SERVICES.length,
+      itemListElement: SERVICES.map((service, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: service.title,
+        url: `${SITE.url}${pathForService(service.slug)}`,
+      })),
+    });
+  }
+
+  if (route.kind === 'insights') {
+    graph.push({
+      '@type': 'ItemList',
+      '@id': `${url}#articles`,
+      name: 'Totherise insights and practical guides',
+      numberOfItems: INSIGHTS.length,
+      itemListElement: INSIGHTS.map((article, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: article.title,
+        url: `${SITE.url}${article.path}`,
+      })),
+    });
+  }
+
+  if (route.kind === 'article') {
+    const article = INSIGHTS.find((item) => item.slug === route.articleSlug);
+    if (article) {
+      graph.push({
+        '@type': 'BlogPosting',
+        '@id': `${url}#article`,
+        isPartOf: { '@id': WEBSITE_ID },
+        mainEntityOfPage: { '@id': `${url}#webpage` },
+        headline: article.title,
+        description: article.metaDescription,
+        url,
+        datePublished: article.datePublished,
+        dateModified: article.dateModified,
+        author: { '@id': ORG_ID },
+        publisher: { '@id': ORG_ID },
+        image: {
+          '@type': 'ImageObject',
+          url: SITE.ogImage,
+          width: SITE.ogImageWidth,
+          height: SITE.ogImageHeight,
+        },
+        articleSection: article.category,
+        inLanguage: SITE.language,
+        wordCount: articleWordCount(article),
+        timeRequired: `PT${articleReadingMinutes(article)}M`,
+      });
+      webPage.mainEntity = { '@id': `${url}#article` };
+    }
+  }
 
   if (route.kind === 'service') {
     const service = SERVICES.find((item) => item.slug === route.serviceSlug);
@@ -288,6 +393,8 @@ export function buildHead(route) {
     ? 'noindex, follow'
     : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   const schema = buildSchema(safeRoute);
+  const isArticle = safeRoute.kind === 'article';
+  const article = isArticle ? INSIGHTS.find((item) => item.slug === safeRoute.articleSlug) : null;
   const lines = [
     `<title>${escapeHtml(safeRoute.title)}</title>`,
     `<meta name="description" content="${escapeHtml(safeRoute.description)}" />`,
@@ -300,7 +407,7 @@ export function buildHead(route) {
 
   lines.push(
     `<meta name="author" content="Totherise" />`,
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${isArticle ? 'article' : 'website'}" />`,
     `<meta property="og:site_name" content="Totherise" />`,
     `<meta property="og:locale" content="en_IN" />`,
     `<meta property="og:url" content="${url}" />`,
@@ -316,6 +423,15 @@ export function buildHead(route) {
     `<meta name="twitter:image" content="${SITE.ogImage}" />`,
     `<meta name="twitter:image:alt" content="${escapeHtml(SITE.ogImageAlt)}" />`
   );
+
+  if (article) {
+    lines.push(
+      `<meta property="article:published_time" content="${article.datePublished}" />`,
+      `<meta property="article:modified_time" content="${article.dateModified}" />`,
+      `<meta property="article:section" content="${escapeHtml(article.category)}" />`,
+      `<meta property="article:author" content="Totherise" />`
+    );
+  }
 
   if (schema) {
     lines.push(

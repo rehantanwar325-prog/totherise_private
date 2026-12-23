@@ -2,11 +2,11 @@ import { Linkedin } from './SocialIcons';
 import { SERVICES_WITH_PATHS } from '../content/services.js';
 const quickLinks = [
   { label: 'Home', href: '/' },
+  { label: 'Services', href: '/services/' },
+  { label: 'Insights', href: '/insights/' },
   { label: 'About Us', href: '/about/' },
-  { label: 'Services', href: '/#services' },
-  { label: 'Process', href: '/#process' },
-  { label: 'Contact', href: '/contact/' },
   { label: 'Web Development in Sikar', href: '/web-development-company-sikar/' },
+  { label: 'Contact', href: '/contact/' },
 ];
 
 const serviceLinks = SERVICES_WITH_PATHS;
@@ -42,7 +42,7 @@ export default function Footer() {
           </div>
 
           <div className="ftr__col">
-            <h4 className="ftr__col-title">Quick Links</h4>
+            <h2 className="ftr__col-title">Quick Links</h2>
             <ul>
               {quickLinks.map((l) => (
                 <li key={l.href}><a href={l.href} className="ftr__link">{l.label}</a></li>
@@ -51,7 +51,7 @@ export default function Footer() {
           </div>
 
           <div className="ftr__col">
-            <h4 className="ftr__col-title">Services</h4>
+            <h2 className="ftr__col-title">Services</h2>
             <ul>
               {serviceLinks.map((s) => (
                 <li key={s.slug}><a href={s.path} className="ftr__link">{s.title}</a></li>
@@ -60,7 +60,7 @@ export default function Footer() {
           </div>
 
           <div className="ftr__col">
-            <h4 className="ftr__col-title">Contact</h4>
+            <h2 className="ftr__col-title">Contact</h2>
             <ul>
               <li className="ftr__contact-item">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>

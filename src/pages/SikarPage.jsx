@@ -51,7 +51,11 @@ export default function SikarPage() {
         badge="Sikar, Rajasthan"
         title="Web Development Company in Sikar, Rajasthan"
         lead="Totherise helps businesses in Sikar look professional online, get found by local customers and turn website visitors into real enquiries."
-        breadcrumbs={[{ label: 'Home', path: '/' }, { label: 'Web Development in Sikar' }]}
+        breadcrumbs={[
+          { label: 'Home', path: '/' },
+          { label: 'Services', path: '/services/' },
+          { label: 'Web Development in Sikar' },
+        ]}
         actions={
           <>
             <a href="/contact/" className="btn-primary">Request a website quote</a>
@@ -153,7 +157,7 @@ export default function SikarPage() {
             </p>
             <p>
               You can read more <a href="/about/">about our team and approach</a>, or see our full range of{' '}
-              <a href="/#services">digital services</a> if you need apps, AI automation or custom software alongside your
+              <a href="/services/">digital services</a> if you need apps, AI automation or custom software alongside your
               website.
             </p>
           </div>

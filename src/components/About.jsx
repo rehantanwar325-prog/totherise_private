@@ -70,7 +70,7 @@ export default function About() {
                         >
                             <span className="abt__card-icon">{card.icon}</span>
                             <div>
-                                <h4 className="abt__card-title">{card.title}</h4>
+                                <h3 className="abt__card-title">{card.title}</h3>
                                 <p className="abt__card-desc">{card.desc}</p>
                             </div>
                         </div>

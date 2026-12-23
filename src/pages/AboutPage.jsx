@@ -45,7 +45,7 @@ export default function AboutPage() {
         actions={
           <>
             <a href="/contact/" className="btn-primary">Work with us</a>
-            <a href="/#services" className="btn-secondary">Explore our services</a>
+            <a href="/services/" className="btn-secondary">Explore our services</a>
           </>
         }
       />

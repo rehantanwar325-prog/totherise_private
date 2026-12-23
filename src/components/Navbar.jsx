@@ -3,8 +3,8 @@ import { Phone } from 'lucide-react';
 
 const navLinks = [
   { label: 'Home', href: '/', match: '/' },
-  { label: 'Services', href: '/#services', match: '/services' },
-  { label: 'Process', href: '/#process' },
+  { label: 'Services', href: '/services/', match: '/services' },
+  { label: 'Insights', href: '/insights/', match: '/insights' },
   { label: 'About Us', href: '/about/', match: '/about' },
   { label: 'Contact', href: '/contact/', match: '/contact' },
 ];
@@ -15,7 +15,8 @@ export default function Navbar({ currentPath = '/' }) {
 
   const isActive = (link) => {
     if (!link.match) return false;
-    return currentPath === link.match || (link.match === '/services' && currentPath.startsWith('/services/'));
+    if (link.match === '/') return currentPath === '/';
+    return currentPath === link.match || currentPath.startsWith(`${link.match}/`);
   };
 
   useEffect(() => {

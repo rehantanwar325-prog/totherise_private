@@ -6,17 +6,22 @@ import TechStack from './components/TechStack';
 import Process from './components/Process';
 import About from './components/About';
 import HomeFaq from './components/HomeFaq';
+import HomeInsights from './components/HomeInsights';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Background3D from './components/Background3D';
 import CustomCursor from './components/CustomCursor';
 import ServicePage from './pages/ServicePage';
+import ServicesPage from './pages/ServicesPage';
+import InsightsPage from './pages/InsightsPage';
+import ArticlePage from './pages/ArticlePage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
 import SikarPage from './pages/SikarPage';
 import NotFoundPage from './pages/NotFoundPage';
 import { getRoute, normalizePath } from './seo/routes.js';
 import { serviceBySlug } from './content/services.js';
+import { insightBySlug } from './content/insights.js';
 
 function HomePage() {
   return (
@@ -27,6 +32,7 @@ function HomePage() {
       <Process />
       <About />
       <HomeFaq />
+      <HomeInsights />
     </>
   );
 }
@@ -71,8 +77,17 @@ function App({ path: initialPath }) {
       case 'home':
         pageContent = <HomePage />;
         break;
+      case 'servicesHub':
+        pageContent = <ServicesPage />;
+        break;
       case 'service':
         pageContent = <ServicePage service={serviceBySlug(route.serviceSlug)} />;
+        break;
+      case 'insights':
+        pageContent = <InsightsPage />;
+        break;
+      case 'article':
+        pageContent = <ArticlePage article={insightBySlug(route.articleSlug)} />;
         break;
       case 'about':
         pageContent = <AboutPage />;
