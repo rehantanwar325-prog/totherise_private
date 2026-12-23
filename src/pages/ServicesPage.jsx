@@ -203,7 +203,7 @@ export default function ServicesPage() {
           <div className="pg-related">
             <a className="pg-related__card" href="/web-development-company-sikar/">
               <span className="pg-related__kicker">Local</span>
-              <h3>Web Development in Sikar</h3>
+              <h3>Website Development Company in Sikar</h3>
               <p>How Totherise helps shops, clinics, consultants and growing companies in Sikar build websites that earn enquiries.</p>
               <span className="pg-related__more">Read more <span aria-hidden="true">&rarr;</span></span>
             </a>

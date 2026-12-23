@@ -5,7 +5,7 @@ const quickLinks = [
   { label: 'Services', href: '/services/' },
   { label: 'Insights', href: '/insights/' },
   { label: 'About Us', href: '/about/' },
-  { label: 'Web Development in Sikar', href: '/web-development-company-sikar/' },
+  { label: 'Website Development in Sikar', href: '/web-development-company-sikar/' },
   { label: 'Contact', href: '/contact/' },
 ];
 

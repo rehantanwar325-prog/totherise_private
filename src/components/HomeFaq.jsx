@@ -55,7 +55,7 @@ export default function HomeFaq() {
               <a className="home-why__link" href="/services/digital-marketing/">Digital marketing</a>
               <a className="home-why__link" href="/services/app-development/">App development</a>
               <a className="home-why__link" href="/services/custom-software/">Custom software</a>
-              <a className="home-why__link" href="/web-development-company-sikar/">Web development in Sikar</a>
+              <a className="home-why__link" href="/web-development-company-sikar/">Website development company in Sikar</a>
             </div>
           </div>
 

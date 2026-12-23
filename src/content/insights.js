@@ -350,7 +350,7 @@ export const INSIGHTS = [
         id: 'website-basics',
         heading: 'Make your website do the local heavy lifting',
         paragraphs: [
-          `Your website is the place you control completely. It needs to tell both customers and search engines what you do, who you help and where you are based. For Totherise's own local page, we explain [web development in Sikar](/web-development-company-sikar/) in detail, and the same principles apply to any local business.`,
+          `Your website is the place you control completely. It needs to tell both customers and search engines what you do, who you help and where you are based. For Totherise's own local page, we explain [website development in Sikar](/web-development-company-sikar/) in detail, and the same principles apply to any local business.`,
         ],
         bullets: [
           `**One clear page per main service.** A page about AC repair should not be buried inside a general list of ten unrelated services. Explain the service, process, questions and coverage area.`,
@@ -435,7 +435,7 @@ export const INSIGHTS = [
       },
       {
         q: 'Can one page target all of Rajasthan?',
-        a: `You can mention that you serve Rajasthan on a main service page, but creating dozens of near-identical city pages usually does not help. Build full location pages only where you genuinely serve customers and can add useful local detail, such as your [Sikar web development page](/web-development-company-sikar/).`,
+        a: `You can mention that you serve Rajasthan on a main service page, but creating dozens of near-identical city pages usually does not help. Build full location pages only where you genuinely serve customers and can add useful local detail, such as your [Sikar website development page](/web-development-company-sikar/).`,
       },
       {
         q: 'Do I need to pay for ads to rank locally?',

@@ -2,7 +2,7 @@ import { SITE, pathForService } from '../content/site.js';
 import { SERVICES } from '../content/services.js';
 import { INSIGHTS, articleWordCount, articleReadingMinutes } from '../content/insights.js';
 
-export const CONTENT_UPDATED = '2026-12-23';
+export const CONTENT_UPDATED = '2026-12-24';
 export const HOME_TITLE = 'Totherise | Web Development, AI & Digital Marketing';
 export const HOME_DESCRIPTION =
   'Totherise is a digital agency in Sikar, Rajasthan. We build websites, mobile apps, AI automation and digital marketing that help businesses grow.';
@@ -86,10 +86,10 @@ export const ROUTES = [
   {
     path: '/web-development-company-sikar/',
     kind: 'local',
-    pageName: 'Web Development Company in Sikar, Rajasthan',
-    title: 'Web Development Company in Sikar | Totherise',
+    pageName: 'Best Website Development Company in Sikar, Rajasthan',
+    title: 'Best Website Development Company in Sikar | Totherise',
     description:
-      'Based in Sikar, Rajasthan, Totherise builds fast, mobile-friendly websites, e-commerce stores and web apps for local businesses. Request a quote.',
+      'Looking for the best website development company in Sikar? Totherise builds fast, mobile-friendly websites, online stores and web apps. Get a quote.',
     breadcrumbs: [
       { label: 'Home', path: '/' },
       { label: 'Services', path: '/services/' },
@@ -136,7 +136,12 @@ const escapeHtml = (value = '') =>
 
 const ORG_ID = `${SITE.url}/#organization`;
 const WEBSITE_ID = `${SITE.url}/#website`;
-const AREA_SERVED = [{ '@type': 'Country', name: 'India' }, { '@type': 'Place', name: 'Worldwide' }];
+const AREA_SERVED = [
+  { '@type': 'City', name: 'Sikar' },
+  { '@type': 'AdministrativeArea', name: 'Rajasthan' },
+  { '@type': 'Country', name: 'India' },
+  { '@type': 'Place', name: 'Worldwide' },
+];
 
 function organizationNode() {
   return {
@@ -171,7 +176,8 @@ function organizationNode() {
       addressCountry: SITE.country,
     },
     areaServed: AREA_SERVED,
-    sameAs: [SITE.linkedin],
+    hasMap: SITE.googleMaps,
+    sameAs: [SITE.linkedin, SITE.googleMaps],
     contactPoint: [
       {
         '@type': 'ContactPoint',
@@ -367,8 +373,8 @@ export function buildSchema(route) {
     graph.push({
       '@type': 'Service',
       '@id': `${url}#service`,
-      name: 'Web Development Company in Sikar',
-      serviceType: 'Web Development',
+      name: 'Best Website Development Company in Sikar',
+      serviceType: 'Website development',
       description: route.description,
       url,
       provider: { '@id': ORG_ID },
@@ -376,6 +382,22 @@ export function buildSchema(route) {
         '@type': 'City',
         name: 'Sikar',
         containedInPlace: { '@type': 'AdministrativeArea', name: 'Rajasthan, India' },
+      },
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Website development services in Sikar',
+        itemListElement: [
+          ['Business website development', 'Mobile-friendly business websites for shops, clinics, consultants, manufacturers and service businesses in Sikar.'],
+          ['E-commerce store development', 'Online stores with product catalogues, cart, payments and delivery details, built on Shopify or a custom React and Next.js storefront.'],
+          ['Local SEO foundations', 'Location-focused pages, clean site structure, metadata and schema that help search engines understand where you work and who you serve.'],
+          ['Booking and enquiry systems', 'Appointment forms, booking flows and lead capture connected to email, WhatsApp or a CRM.'],
+          ['Website redesign and speed improvements', 'Rebuilds of outdated or slow websites with a modern, lightweight structure for fast mobile loading.'],
+          ['Custom web apps and portals', 'Customer portals, dashboards, internal tools and web applications built around how your team works.'],
+        ].map(([name, description], index) => ({
+          '@type': 'Offer',
+          position: index + 1,
+          itemOffered: { '@type': 'Service', name, description, provider: { '@id': ORG_ID } },
+        })),
       },
     });
   }

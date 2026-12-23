@@ -19,6 +19,7 @@ export const SITE = {
   country: 'IN',
   countryName: 'India',
   linkedin: 'https://www.linkedin.com/company/totherise',
+  googleMaps: 'https://maps.google.com/?cid=11078146213418608596',
   themeColor: '#7c3aed',
   language: 'en',
   tagline: 'Transform Your Business To The Next Digital Level',
