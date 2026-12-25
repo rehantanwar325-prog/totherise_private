@@ -3,7 +3,7 @@ import { SERVICES } from '../content/services.js';
 import { INSIGHTS, articleWordCount, articleReadingMinutes } from '../content/insights.js';
 import { SIKAR_FAQS } from '../content/sikarFaqs.js';
 
-export const CONTENT_UPDATED = '2026-12-25';
+export const CONTENT_UPDATED = '2026-12-26';
 export const HOME_TITLE = 'Totherise | Web Development, AI & Digital Marketing';
 export const HOME_DESCRIPTION =
   'Totherise is a digital agency in Sikar, Rajasthan. We build websites, mobile apps, AI automation and digital marketing that help businesses grow.';

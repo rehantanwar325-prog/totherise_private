@@ -103,6 +103,13 @@ const localFaqs = SIKAR_FAQS;
 
 const relatedGuides = [
   {
+    href: '/insights/website-design-sikar-what-customers-check/',
+    kicker: 'Website design',
+    title: 'Website Design in Sikar: 9 Things Customers Check',
+    desc: 'What local customers notice on a phone before they call, and how to get each detail right.',
+    more: 'Read the design guide',
+  },
+  {
     href: '/insights/choose-website-development-company-sikar/',
     kicker: 'Hiring guide',
     title: 'How to Choose a Website Development Company in Sikar',

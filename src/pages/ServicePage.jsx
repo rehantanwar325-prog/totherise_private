@@ -14,9 +14,9 @@ const RELATED = {
 };
 
 const RELATED_INSIGHTS = {
-  'web-development': ['choose-website-development-company-sikar', 'website-cost-sikar-small-business', 'website-redesign-checklist-small-business'],
+  'web-development': ['website-design-sikar-what-customers-check', 'choose-website-development-company-sikar', 'website-cost-sikar-small-business', 'website-redesign-checklist-small-business'],
   'ai-automation': ['ai-chatbots-small-business-guide', 'website-cost-sikar-small-business'],
-  'digital-marketing': ['local-seo-checklist-sikar-businesses', 'choose-website-development-company-sikar', 'website-cost-sikar-small-business'],
+  'digital-marketing': ['local-seo-checklist-sikar-businesses', 'choose-website-development-company-sikar', 'website-design-sikar-what-customers-check'],
   'app-development': ['ai-chatbots-small-business-guide'],
   'custom-software': ['ai-chatbots-small-business-guide'],
 };

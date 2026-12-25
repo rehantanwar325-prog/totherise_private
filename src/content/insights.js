@@ -5,6 +5,183 @@ export const INSIGHT_DATE = '2026-12-23';
 
 export const INSIGHTS = [
   {
+    slug: 'website-design-sikar-what-customers-check',
+    category: 'Website Design',
+    path: '/insights/website-design-sikar-what-customers-check/',
+    title: 'Website Design in Sikar: 9 Things Local Customers Check Before They Call',
+    shortTitle: 'What local customers check in a website design',
+    metaTitle: 'Website Design in Sikar: What Customers Check | Totherise',
+    metaDescription:
+      'What makes a website design in Sikar win enquiries? See the 9 things local customers check on mobile, from speed and tap-to-call to trust.',
+    excerpt:
+      'A website can look good and still lose enquiries. Here are the nine things local customers check on a phone before they call, and how to get each one right.',
+    heroLead:
+      'Your website has a few seconds on a phone to answer three questions: what do you do, can I trust you, and how do I contact you? Here are nine things local customers check before they call, and how to get each one right.',
+    datePublished: '2026-12-26',
+    dateModified: '2026-12-26',
+    dateDisplay: '26 December 2026',
+    keyPoints: [
+      'Local customers judge your website on a phone, usually after finding you on Google Search or Maps.',
+      'Clear service details, one-tap calling and fast mobile pages matter more than decorative animations.',
+      'Real photos, genuine reviews and consistent business details help visitors trust you before they call.',
+      'Test your own website on mobile data and fix the small friction points that quietly lose enquiries.',
+    ],
+    sections: [
+      {
+        id: 'first-impression',
+        heading: 'What website design in Sikar needs to do',
+        paragraphs: [
+          `Website design is often mistaken for choosing colours and arranging pictures. For a business in Sikar, design has a more practical job: help a customer understand your offer quickly, believe you are a real and reliable business, and take the next step without hunting around.`,
+          `Most people will meet your website on a phone. They may have found you through a local search, a Google Maps listing, a WhatsApp share or a recommendation. Within a few seconds they decide whether to stay or try the next option. Good design removes doubt at that moment.`,
+          `If you are comparing designers and developers, it helps to understand [how to choose a website development company in Sikar](/insights/choose-website-development-company-sikar/) before you approve any design.`,
+        ],
+      },
+      {
+        id: 'nine-checks',
+        heading: '9 things local customers check before they call',
+        paragraphs: [
+          `Use this list as a practical review of your own website, or as a brief for your designer. Every item is something a real visitor notices, whether they realise it or not.`,
+        ],
+        table: {
+          headers: ['What customers check', 'Why it matters', 'How to get it right'],
+          rows: [
+            [
+              'Clear name and service',
+              'Can I tell in the first screen what you do and who you help?',
+              'Use a short headline that names your service and city, such as "Website development in Sikar" or "Dental clinic in Sikar". Add one line about the customer problem you solve.',
+            ],
+            [
+              'One-tap call and WhatsApp',
+              'A customer ready to ask a question should not have to copy a number.',
+              'Show your phone number in the header on mobile and use a tap-to-call button. If you use WhatsApp, link it clearly and say what response time to expect.',
+            ],
+            [
+              'Fast loading on mobile data',
+              'Slow pages frustrate visitors and search engines alike.',
+              'Compress photos, avoid heavy sliders and test your pages on a phone using mobile data, not only office Wi-Fi.',
+            ],
+            [
+              'Location and service area',
+              'People want to know you actually serve their area.',
+              'Mention Sikar and nearby towns in your content, footer and contact page. Keep the same address, phone and business name everywhere.',
+            ],
+            [
+              'Real photos and real details',
+              'Stock photos and vague claims make a business feel anonymous.',
+              'Use your own shop, team, product or work photos where possible. Show your real locality, and avoid fake awards or made-up numbers.',
+            ],
+            [
+              'Services and a clear quote process',
+              'A visitor needs to know whether you handle their specific need.',
+              'Give each main service a short page or section. Explain what happens after an enquiry and what information you need from them.',
+            ],
+            [
+              'Genuine reviews and proof',
+              'Reviews are one of the first things people look for.',
+              'Link to your Google Business Profile and display real customer feedback with permission. Ask happy customers for honest Google reviews; never buy or invent them.',
+            ],
+            [
+              'Simple enquiry form',
+              'A long form feels like work, especially on a phone.',
+              'Ask only for name, phone and a line about the requirement. Test that notifications reach your inbox or WhatsApp.',
+            ],
+            [
+              'Consistent Google Business Profile',
+              'Your website and Maps listing should look like the same business.',
+              'Match your business name, phone, address, hours and services on the website with your Google Business Profile. Add a link to your website from the profile too.',
+            ],
+          ],
+        },
+      },
+      {
+        id: 'mobile-first-design',
+        heading: 'Design for the thumb first, the desktop second',
+        paragraphs: [
+          `A desktop screen has room for sidebars, wide banners and long menus. A phone does not. Mobile-first design means deciding the order of information for a small screen first, then expanding the layout for larger screens.`,
+          `In practice, that means the business name and phone link should be easy to reach with one thumb, headings should be readable without zooming, buttons should be large enough to tap, and forms should need as few keystrokes as possible. Decorative effects that delay the page or cover the content should be removed.`,
+          `Our web development team builds [mobile-first websites](/services/web-development/) as standard, because most enquiries start on a phone. When a page feels slow or cluttered, the [website redesign checklist](/insights/website-redesign-checklist-small-business/) helps you decide whether to fix it or rebuild it.`,
+        ],
+      },
+      {
+        id: 'design-vs-development',
+        heading: 'Website design vs website development: what is the difference?',
+        paragraphs: [
+          `Website design covers how the site looks, how the pages are arranged and how easy it is for visitors to find what they need. It includes layout, typography, colours, imagery, buttons and the overall flow from landing to enquiry.`,
+          `Website development covers the technical build: coding the pages, making them fast and secure, connecting forms and WhatsApp, setting up search-friendly titles and structured data, and handling backups or updates.`,
+          `The two work best together. A beautiful design on a slow, poorly structured build will frustrate visitors and Google. A technically solid site with confusing design will not win enquiries either. [Our website development company in Sikar](/web-development-company-sikar/) handles both sides under one roof, with one clear process from discovery to launch.`,
+        ],
+      },
+      {
+        id: 'design-mistakes',
+        heading: 'Design choices that quietly cost you enquiries',
+        bullets: [
+          `**Hiding the phone number.** If someone has to scroll to the footer to find your number, many will simply leave.`,
+          `**A homepage slideshow of stock photos.** Large sliders slow the page down and push your actual message below the fold.`,
+          `**Writing about yourself first.** Visitors care about their problem. Lead with the customer's need, then explain who you are.`,
+          `**Too many choices.** Every section asking for a different action can confuse people. Pick one primary next step, usually a call or a short enquiry.`,
+          `**Tiny text and low contrast.** Pale grey words on a dark background may look stylish on a designer's monitor but are hard to read outdoors on a phone.`,
+          `**PDFs instead of web pages.** Menus, catalogues and price lists buried in PDFs are awkward on a phone and usually invisible to search engines.`,
+          `**Pop-ups that cover the page.** Timed pop-ups can block the very content a visitor came to read.`,
+          `**Auto-playing video or music.** Surprise sound is unwelcome in an office or outside. Let visitors choose to play media.`,
+        ],
+      },
+      {
+        id: 'five-minute-test',
+        heading: 'A five-minute test for your current website',
+        paragraphs: [
+          `Open your own website on your phone using mobile data. Then check the following points:`,
+        ],
+        steps: [
+          `**Find the phone number.** Can you spot it and tap it within five seconds?`,
+          `**Read the first screen.** Does it say what you do and where you work without scrolling?`,
+          `**Open the menu.** Are the main services easy to find with one thumb?`,
+          `**Tap your main button.** Does the form or WhatsApp link work and take you somewhere useful?`,
+          `**Check speed.** Does the page appear quickly, or do images pop in slowly?`,
+          `**Search your business on Google.** Do the website title, description and Maps details match what you offer?`,
+        ],
+      },
+      {
+        id: 'template-or-custom',
+        heading: 'Template, custom design or DIY builder: which fits?',
+        paragraphs: [
+          `There is no single right answer. A simple business website that mainly explains services and collects calls can work well on a clean template, provided it is fast, secure and properly set up for search. A DIY builder may suit a very small budget if you have time to write and update content yourself.`,
+          `Custom design makes more sense when you need a specific customer journey, booking or quoting flows, integrations with other tools, or a look that sets you apart from local competitors. The same is true if your site must support an online store or customer portal later.`,
+          `Ask any website design company in Sikar to explain the trade-offs in plain language. A good partner will not sell you a complex build if a simpler site meets your needs, and will tell you what you must own and maintain either way. Our guide to [website costs for a small business in Sikar](/insights/website-cost-sikar-small-business/) explains what should be in a quote.`,
+        ],
+      },
+      {
+        id: 'next-step',
+        heading: 'Bring your website questions to us',
+        paragraphs: [
+          `If you are planning a new website or want an honest opinion on your existing one, tell us what your business does and what you want the site to achieve. We will explain the next steps in plain language and, if it is a fit, share a written scope with milestones and pricing.`,
+          `You can see [what we build for local businesses](/web-development-company-sikar/#local-services), read [how to prepare for a first call](/insights/choose-website-development-company-sikar/), or [contact us directly](/contact/).`,
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does website design in Sikar cost?',
+        a: `Cost depends on the number of pages, whether the design is custom or template-based, content writing, photos, features such as booking or online payments, and ongoing support. There is no honest single price before someone understands your requirements. Our guide to [website costs for a small business in Sikar](/insights/website-cost-sikar-small-business/) explains what drives the quote and what a good proposal should include.`,
+      },
+      {
+        q: 'Do I need custom website design or will a template work?',
+        a: `A well-built template can work for a simple business website that explains your services and collects enquiries. Custom design is better when you need a distinct brand experience, special customer journeys, bookings, integrations or future features. Compare the total cost of ownership, speed and how easy each option is to update.`,
+      },
+      {
+        q: 'How long does website design take?',
+        a: `It depends on scope, how quickly content is ready and how fast feedback comes. After discovery we agree the pages, milestones and delivery schedule in writing. Delays usually come from pending text, photos or approvals, so the more you prepare early, the smoother the timeline.`,
+      },
+      {
+        q: 'Should I hire a web designer in Sikar or from another city?',
+        a: `A local designer offers easy face-to-face meetings and knowledge of local customers. A designer from another city may offer a specialisation or extra capacity. Compare the same points: clear scope, mobile speed, search basics, ownership of your domain and content, communication, and support after launch. Our [hiring guide](/insights/choose-website-development-company-sikar/) walks you through the questions.`,
+      },
+    ],
+    relatedServices: ['web-development', 'digital-marketing'],
+    relatedInsights: ['choose-website-development-company-sikar', 'website-redesign-checklist-small-business'],
+    ctaTitle: 'Want a website design that turns local visitors into enquiries?',
+    ctaText: `Tell us what your business does and the kind of customers you want to reach. We will reply within 24 hours with practical next steps.`,
+  },
+  {
     slug: 'choose-website-development-company-sikar',
     category: 'Hiring Guide',
     path: '/insights/choose-website-development-company-sikar/',
@@ -179,7 +356,7 @@ export const INSIGHTS = [
       },
     ],
     relatedServices: ['web-development', 'digital-marketing'],
-    relatedInsights: ['website-cost-sikar-small-business', 'website-redesign-checklist-small-business'],
+    relatedInsights: ['website-design-sikar-what-customers-check', 'website-cost-sikar-small-business', 'website-redesign-checklist-small-business'],
     ctaTitle: 'Want a clear, written website scope?',
     ctaText: `Tell us what your business needs. We will reply within 24 hours with practical next steps and, if it is a fit, a written scope with milestones and pricing.`,
   },
@@ -354,7 +531,7 @@ export const INSIGHTS = [
       },
     ],
     relatedServices: ['web-development', 'digital-marketing'],
-    relatedInsights: ['choose-website-development-company-sikar', 'website-cost-sikar-small-business'],
+    relatedInsights: ['website-design-sikar-what-customers-check', 'choose-website-development-company-sikar', 'website-cost-sikar-small-business'],
     ctaTitle: 'Not sure if you need a redesign or a few fixes?',
     ctaText: `Send us your website link and what you want it to achieve. We will reply within 24 hours with a clear recommendation.`,
   },
@@ -507,7 +684,7 @@ export const INSIGHTS = [
       },
     ],
     relatedServices: ['web-development', 'digital-marketing'],
-    relatedInsights: ['local-seo-checklist-sikar-businesses', 'ai-chatbots-small-business-guide'],
+    relatedInsights: ['website-design-sikar-what-customers-check', 'local-seo-checklist-sikar-businesses', 'ai-chatbots-small-business-guide'],
     ctaTitle: 'Want a clear scope and price for your website?',
     ctaText: `Tell us what your business does and what the website needs to achieve. We will reply within 24 hours with practical next steps.`,
   },
@@ -797,7 +974,7 @@ export const INSIGHTS = [
       },
     ],
     relatedServices: ['digital-marketing', 'web-development'],
-    relatedInsights: ['choose-website-development-company-sikar', 'website-cost-sikar-small-business'],
+    relatedInsights: ['website-design-sikar-what-customers-check', 'choose-website-development-company-sikar', 'website-cost-sikar-small-business'],
     ctaTitle: 'Want more local customers to find your business?',
     ctaText: `Tell us about your business and where your customers come from today. We will suggest a focused starting point for local SEO.`,
   },
