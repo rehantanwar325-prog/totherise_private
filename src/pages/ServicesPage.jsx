@@ -207,6 +207,12 @@ export default function ServicesPage() {
               <p>How Totherise helps shops, clinics, consultants and growing companies in Sikar build websites that earn enquiries.</p>
               <span className="pg-related__more">Read more <span aria-hidden="true">&rarr;</span></span>
             </a>
+            <a className="pg-related__card" href="/insights/choose-website-development-company-sikar/">
+              <span className="pg-related__kicker">Hiring guide</span>
+              <h3>How to Choose a Web Development Company</h3>
+              <p>10 questions to ask before paying an advance, and the answers a good company should give.</p>
+              <span className="pg-related__more">Read the hiring guide <span aria-hidden="true">&rarr;</span></span>
+            </a>
             <a className="pg-related__card" href="/insights/website-cost-sikar-small-business/">
               <span className="pg-related__kicker">Guide</span>
               <h3>How Much Does a Website Cost?</h3>

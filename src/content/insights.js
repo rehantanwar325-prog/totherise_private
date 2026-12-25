@@ -5,6 +5,360 @@ export const INSIGHT_DATE = '2026-12-23';
 
 export const INSIGHTS = [
   {
+    slug: 'choose-website-development-company-sikar',
+    category: 'Hiring Guide',
+    path: '/insights/choose-website-development-company-sikar/',
+    title: 'How to Choose a Website Development Company in Sikar: 10 Questions to Ask',
+    shortTitle: 'How to choose a website development company in Sikar',
+    metaTitle: 'Choose a Website Development Company in Sikar | Totherise',
+    metaDescription:
+      '10 questions to ask before hiring a website development company in Sikar. Compare scope, speed, SEO, ownership, support and pricing fairly.',
+    excerpt:
+      'Hiring a web developer is easier when you know what to ask. Use these 10 questions to compare Sikar website development companies on scope, speed, SEO, ownership and support.',
+    heroLead:
+      'The right website development company can save you months of rework. The wrong one can leave you with a slow site you cannot update. Here are ten questions that make the difference clear before you pay any advance.',
+    datePublished: '2026-12-25',
+    dateModified: '2026-12-25',
+    dateDisplay: '25 December 2026',
+    keyPoints: [
+      'Start with the business outcome you need, not the list of technologies.',
+      'Ask every provider the same 10 questions and compare the answers in writing.',
+      'A fair quote explains scope, timeline, ownership, SEO basics and post-launch support.',
+      'Check mobile speed, local search setup and genuine reviews before you commit.',
+    ],
+    sections: [
+      {
+        id: 'start-with-outcome',
+        heading: 'Start with the outcome, not the technology',
+        paragraphs: [
+          `Most business owners in Sikar begin the search with a simple thought: "I need a website." That is a good start, but it is not enough to judge a proposal. Two companies can both promise a "professional website" and mean completely different things.`,
+          `Before you call anyone, write down what the website must achieve. Do you want more phone calls, WhatsApp enquiries, online orders, appointment bookings or job applications? Who is the customer you are trying to reach, and what do they need to see before they trust you?`,
+          `A provider who asks about your customers, your services and how enquiries reach you today is already showing better judgement than one who sends a price list in the first reply. [Our website development process](/web-development-company-sikar/#local-process) starts with that discovery conversation, and any serious company should be able to explain how theirs works.`,
+        ],
+      },
+      {
+        id: 'ten-questions',
+        heading: '10 questions to ask every website development company in Sikar',
+        paragraphs: [
+          `Save or print this list. Ask the same questions to each provider and note their answers. The goal is not to catch anyone out; it is to compare offers fairly and spot gaps before they become expensive surprises.`,
+        ],
+        table: {
+          headers: ['Question to ask', 'What a good answer includes', 'Warning sign'],
+          rows: [
+            [
+              'What will this website need to achieve for my business?',
+              'A conversation about your customers, services and enquiries before any design talk.',
+              'A ready-made package pushed at you before they understand how your business works.',
+            ],
+            [
+              'What exactly is included in the price?',
+              'A written, page-by-page scope covering design, content, features, testing and handover.',
+              'A single lump-sum number with no deliverables listed.',
+            ],
+            [
+              'Who will write the content and source the images?',
+              'A clear split of what you provide and what they write, edit or source for you.',
+              'Everyone assumes text and photos will appear by magic after you pay.',
+            ],
+            [
+              'How will the site load on a phone in Sikar?',
+              'Testing on real screen sizes, optimised images and scripts, and attention to mobile speed.',
+              'They only talk about how the desktop homepage will look.',
+            ],
+            [
+              'What SEO setup is included from day one?',
+              'Clean page titles, descriptions, headings, structured data, sitemap and search console setup.',
+              'SEO is only offered as an expensive extra after launch.',
+            ],
+            [
+              'Will I own my domain, content and accounts?',
+              'Your domain and hosting are in your name or easily transferable, and you get admin access.',
+              'The provider keeps the domain or logins to lock you in.',
+            ],
+            [
+              'Can I update content myself after launch?',
+              'A content system suited to your team, plus a short training or handover session.',
+              'Every small text change needs a paid developer ticket.',
+            ],
+            [
+              'What does your process and timeline look like?',
+              'Clear stages, milestones and what you must approve at each step.',
+              'Vague promises like "it will be done soon" with no schedule.',
+            ],
+            [
+              'What happens after the website goes live?',
+              'Written support terms for fixes, updates, backups, security and new features.',
+              'They disappear after final payment, or support is never defined.',
+            ],
+            [
+              'Can you show similar work and share references?',
+              'Real examples you can open on your phone and, where possible, past clients you can speak to.',
+              'Only stock screenshots or claims that cannot be checked.',
+            ],
+          ],
+        },
+        bullets: [
+          `**A useful follow-up:** ask each provider what they would change if your budget were smaller. Companies who understand priorities can explain where to start lean without cutting the basics.`,
+        ],
+      },
+      {
+        id: 'good-process',
+        heading: 'What a fair website development process looks like',
+        paragraphs: [
+          `A trustworthy process is easy to describe. It moves from understanding to a written plan, then design, build, testing and launch, with clear points where you review and approve the work.`,
+        ],
+        steps: [
+          `**Discovery.** A call or meeting to understand your business, customers, services and goals, plus any existing website or tools.`,
+          `**Written scope and milestones.** You receive a page plan, feature list, timeline and price before any design or code begins.`,
+          `**Design and build.** You see the design and working pages at agreed milestones and give feedback before the next stage is locked.`,
+          `**Pre-launch checks.** Forms, phone links, mobile speed, search basics, redirects and tracking are tested before going live.`,
+          `**Handover and support.** You receive access, basic training and a clear support arrangement for what comes next.`,
+        ],
+      },
+      {
+        id: 'more-than-design',
+        heading: 'Look beyond the homepage',
+        paragraphs: [
+          `A beautiful homepage is not a strategy. Ask how the company will help customers find and trust your business after the design is approved. A useful website needs clear service pages, fast mobile loading, simple enquiry routes and a structure search engines can understand.`,
+          `Our [website cost guide for Sikar businesses](/insights/website-cost-sikar-small-business/) explains what a proper quote should include. Use it together with the ten questions above when you compare any two proposals.`,
+        ],
+      },
+      {
+        id: 'local-search',
+        heading: 'Check how they handle local search',
+        paragraphs: [
+          `A website alone does not put your business on the map. Local customers often find businesses through Google Search and Google Maps, and both need consistent information. Ask whether the website project includes the foundations: a page for each main service, clear location details, proper page titles, structured data and links to your Google Business Profile.`,
+          `A complete local setup also includes your Google Business Profile: the right primary category, accurate services, description, photos and a steady flow of genuine customer reviews. Our [local SEO checklist for Sikar businesses](/insights/local-seo-checklist-sikar-businesses/) walks through each step. The website developer may handle the technical foundations while you or your marketing team manage the profile, but the split should be clear from the start.`,
+        ],
+      },
+      {
+        id: 'local-or-outside',
+        heading: 'Local company or outside agency: which is better?',
+        paragraphs: [
+          `A local Sikar company offers easy meetings, understanding of the local market and usually faster communication. An agency outside Sikar may offer a particular specialisation or extra capacity. Neither is automatically better; the answers to the ten questions above matter more than the pin code.`,
+          `If you work with a remote team, agree on how updates and approvals will happen: video calls, emails and written summaries. If you work with a local team, ask how quickly you can meet in person and who your single point of contact is. Clarity beats proximity.`,
+        ],
+      },
+      {
+        id: 'mistakes',
+        heading: 'Common mistakes to avoid when hiring',
+        bullets: [
+          `**Choosing only on the lowest price.** A cheap website without proper structure, speed or training often costs more when you have to rebuild it later.`,
+          `**Paying a large advance before seeing a scope.** Start with a clear document and milestones, and tie payments to delivered work.`,
+          `**Leaving content and images to the last week.** Delays usually come from missing content and slow feedback, not from coding speed.`,
+          `**Ignoring mobile speed.** Most local customers will open your site on a phone. Test every shortlisted provider's own website on your mobile data first.`,
+          `**Forgetting about ownership.** Confirm that your domain, hosting and content accounts stay in your control.`,
+          `**Skipping the review step.** Respond to feedback requests on time so the project does not stall for a week over one paragraph.`,
+        ],
+      },
+      {
+        id: 'test-us',
+        heading: 'Test Totherise against the same checklist',
+        paragraphs: [
+          `We wrote this guide because clearer buyers make better projects. If you are still comparing options, hold us to the same ten questions. You can read how we work and what every website includes on our [website development company in Sikar](/web-development-company-sikar/) page, or [talk to us directly](/contact/).`,
+          `Bring your list to the first call. A good provider will welcome specific questions, give direct answers and put the important points in writing.`,
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Should I choose a website development company in Sikar or from another city?',
+        a: `There is no rule that says local is always better. A company in Sikar gives you the option of meeting face to face and understands the local customer base. An outside company may suit a specialised project. Compare the same clear questions: scope, communication, quality, SEO basics, ownership and support.`,
+      },
+      {
+        q: 'How long should it take to get a written quote?',
+        a: `After a proper discovery conversation, a quote for a simple business website should not take weeks. At Totherise we reply within 24 hours with next steps, and a detailed written scope follows once we understand your requirements. If a provider cannot explain the scope or timeline clearly, ask why before paying anything.`,
+      },
+      {
+        q: 'Is the cheapest website quote the best value?',
+        a: `Not necessarily. Look at total value: what is included, mobile speed, searchability, how easy the site is to update and the support after launch. A low quote that leaves out content, testing or support can become expensive later.`,
+      },
+      {
+        q: 'What should I prepare before contacting a web development company?',
+        a: `Write down your services, your ideal customer, a few websites you like and why, the content and photos you already have, and the main outcome you want: calls, enquiries, orders or bookings. A short brief helps every provider give you a more realistic proposal.`,
+      },
+    ],
+    relatedServices: ['web-development', 'digital-marketing'],
+    relatedInsights: ['website-cost-sikar-small-business', 'website-redesign-checklist-small-business'],
+    ctaTitle: 'Want a clear, written website scope?',
+    ctaText: `Tell us what your business needs. We will reply within 24 hours with practical next steps and, if it is a fit, a written scope with milestones and pricing.`,
+  },
+  {
+    slug: 'website-redesign-checklist-small-business',
+    category: 'Web Development',
+    path: '/insights/website-redesign-checklist-small-business/',
+    title: 'Website Redesign Checklist for Small Businesses: When to Rebuild and What to Protect',
+    shortTitle: 'Website redesign checklist for small businesses',
+    metaTitle: 'Website Redesign Checklist for Small Businesses | Totherise',
+    metaDescription:
+      'A practical website redesign checklist for small businesses in Sikar and Rajasthan: signs you need a rebuild, what to protect and how to plan it.',
+    excerpt:
+      'A redesign should bring more enquiries, not break what already works. Here is when to rebuild your website, what to protect and a step-by-step checklist.',
+    heroLead:
+      'If your website looks dated, loads slowly or is hard to update, a redesign can help. But a rebuild without a plan can lose the pages and rankings that already bring customers. Here is how to decide and prepare.',
+    datePublished: '2026-12-25',
+    dateModified: '2026-12-25',
+    dateDisplay: '25 December 2026',
+    keyPoints: [
+      'Redesign when the current site blocks enquiries, speed or easy updates, not only because you are bored of the design.',
+      'Protect existing pages that bring traffic, redirect old URLs and carry your content across.',
+      'Fix mobile speed, clear calls to action and search basics during the rebuild, not months later.',
+      'Plan content, milestones and support before work starts so the project does not stall.',
+    ],
+    sections: [
+      {
+        id: 'signs-you-need-a-redesign',
+        heading: 'Signs it is time for a website redesign',
+        paragraphs: [
+          `Not every business needs a new website. Sometimes a few focused fixes are enough. A redesign is worth considering when the current site actively stops you from growing or from looking credible to customers.`,
+        ],
+        bullets: [
+          `**It is slow and hard to use on a phone.** Customers leave before they see your services or find your phone number.`,
+          `**It looks outdated next to competitors.** Visitors judge whether you are active and trustworthy before they call.`,
+          `**You cannot update content without a developer.** New services, offers and photos wait weeks or never go live.`,
+          `**It is not bringing enquiries.** Phone numbers are hidden, forms fail or pages describe your business in vague words.`,
+          `**Small changes keep breaking the layout.** That usually means the technical foundation is fragile.`,
+          `**You are changing focus or moving domain.** Sometimes a planned migration is safer than patching old problems.`,
+        ],
+      },
+      {
+        id: 'what-to-protect',
+        heading: 'What to protect during a redesign',
+        paragraphs: [
+          `A redesign can recover revenue or quietly lose it. Before anything is taken down, protect the assets that already work.`,
+        ],
+        bullets: [
+          `**Pages that bring traffic or enquiries.** Check Search Console or analytics to see which pages people already find useful, and keep or improve them rather than deleting them.`,
+          `**Current search rankings and links.** Add permanent (301) redirects from old page links to the new ones so visitors and Google land on the right page.`,
+          `**Contact details and trust signals.** Phone number, WhatsApp, address details, service areas, policies and any genuine customer reviews or certificates should move across.`,
+          `**Your domain and email.** Keep your domain, DNS access and business email working; a migration should not cut off enquiries.`,
+          `**Your content and customer data.** Keep copies of text, images and form submissions before switching to a new system.`,
+        ],
+      },
+      {
+        id: 'redesign-checklist',
+        heading: 'The 10-point website redesign checklist',
+        paragraphs: [
+          `Use this checklist while planning the project and again before launch. It applies whether your business is in Sikar, elsewhere in Rajasthan or selling across India.`,
+        ],
+        table: {
+          headers: ['Area', 'What to check', 'Done when...'],
+          rows: [
+            [
+              'Goals',
+              'What must the new site improve: calls, enquiries, orders or credibility?',
+              'You can name one or two primary outcomes and how you will measure them.',
+            ],
+            [
+              'Pages',
+              'Which pages customers need and which can be merged or removed.',
+              'A page plan is approved and pages that bring traffic are protected.',
+            ],
+            [
+              'Content',
+              'Who writes the copy, collects photos and checks facts?',
+              'Each page has an owner and a deadline.',
+            ],
+            [
+              'Mobile speed',
+              'How fast the new site loads on a phone, including images and scripts.',
+              'Pages are tested on real mobile screens and slower connections.',
+            ],
+            [
+              'SEO basics',
+              'Titles, descriptions, headings, structured data, sitemap and redirects.',
+              'Every key page has proper metadata and old URLs redirect correctly.',
+            ],
+            [
+              'Enquiries',
+              'Phone links, WhatsApp, forms and where notifications go.',
+              'You test every enquiry route yourself before launch.',
+            ],
+            [
+              'Trust',
+              'Service details, location, policies, genuine reviews and clear quote information.',
+              'A new visitor can tell what you do, where you are and how to contact you.',
+            ],
+            [
+              'Google presence',
+              'Google Business Profile category, description, photos and review link.',
+              'Profile details match the new website, including name and phone.',
+            ],
+            [
+              'Control',
+              'Who owns the domain, hosting, analytics and admin access.',
+              'You have your own logins and can recover access without a fight.',
+            ],
+            [
+              'After launch',
+              'Support, backups, updates and a plan for improvements.',
+              'Support terms are written down and you know who to call.',
+            ],
+          ],
+        },
+      },
+      {
+        id: 'technology',
+        heading: 'Choosing the right tools for the new website',
+        paragraphs: [
+          `A redesign is a chance to choose a lean foundation. For most business websites, we use [React and Next.js](/services/web-development/) to build fast, secure pages that are easy to extend with booking forms, customer portals or other features later. For online stores, Shopify or a custom storefront can be a better fit depending on the product range and how you want to manage inventory. For content-heavy websites, a content management system lets your team update pages without touching code.`,
+          `The right question is not "which technology is the latest?" but "which setup will stay fast, secure and easy to update for the next few years?" Ask any provider to explain their choice in plain language.`,
+        ],
+      },
+      {
+        id: 'launch-day',
+        heading: 'Launch day: avoid downtime and lost enquiries',
+        paragraphs: [
+          `A launch is a switch, not a magic trick. Pick a quiet time for your business, keep the old site reachable until the new one is fully tested, and check every form, phone link and page on mobile before changing the domain settings.`,
+        ],
+        steps: [
+          `**Back up everything.** Keep copies of the old site, content, images and account access.`,
+          `**Test the new site end to end.** Click every menu item, submit every form, check phone and WhatsApp links and review mobile speed.`,
+          `**Map redirects.** Send each old page to the closest matching new page with a permanent redirect.`,
+          `**Update Google Business Profile and directories.** Make sure the website link, phone and address are consistent everywhere.`,
+          `**Monitor after launch.** Check Search Console, analytics and form notifications daily for the first week and fix issues quickly.`,
+        ],
+      },
+      {
+        id: 'cost-and-timeline',
+        heading: 'What a redesign costs and how long it takes',
+        paragraphs: [
+          `Redesign costs depend on page count, custom design, content writing, new features, migration work and support. There is no honest fixed price before the old site and requirements are reviewed. Our guide to [how much a website costs for a small business in Sikar](/insights/website-cost-sikar-small-business/) explains what drives the number and what a good quote includes.`,
+          `Timelines follow scope and feedback speed. A redesign needs your content and approvals at each milestone, so budget time for reviews as well as development. If someone promises a complex rebuild in a few days without asking about your content or existing pages, ask how they will keep quality under control.`,
+        ],
+      },
+      {
+        id: 'next-step',
+        heading: 'Planning a redesign for your business?',
+        paragraphs: [
+          `If you want a second opinion on your current website, send us the link and what you want it to achieve. We will explain whether a redesign or focused fixes make more sense, and outline the scope if a rebuild is needed. You can also see how we approach [website design and development in Sikar](/web-development-company-sikar/) and read [our process](/web-development-company-sikar/#local-process).`,
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Will a redesign hurt my Google rankings?',
+        a: `A carefully planned redesign can protect rankings: keep or improve pages that already bring traffic, add permanent redirects from old URLs and fix technical issues during the rebuild. Problems usually happen when old pages are deleted without redirects or new pages lose their titles and content. Google needs time to recrawl, so monitor Search Console after launch.`,
+      },
+      {
+        q: 'How long does a website redesign take?',
+        a: `It depends on the number of pages, new features, content readiness and feedback speed. A focused brochure site is faster than an online store or portal. After discovery we agree on milestones and a delivery schedule before work starts, so both sides know what to expect.`,
+      },
+      {
+        q: 'Can I keep my current domain and email?',
+        a: `Yes. In most cases you keep your domain and business email and only point them to the new website or adjust email settings. A provider should explain exactly what will change and never lock you out of your accounts.`,
+      },
+      {
+        q: 'Should I redesign my site if it already brings enquiries?',
+        a: `Not automatically. If the site still brings enquiries and is easy to update, ask a developer whether targeted improvements to speed, design or specific pages would achieve the same result for less. A redesign makes the most sense when the current site blocks growth or is hard to maintain.`,
+      },
+    ],
+    relatedServices: ['web-development', 'digital-marketing'],
+    relatedInsights: ['choose-website-development-company-sikar', 'website-cost-sikar-small-business'],
+    ctaTitle: 'Not sure if you need a redesign or a few fixes?',
+    ctaText: `Send us your website link and what you want it to achieve. We will reply within 24 hours with a clear recommendation.`,
+  },
+  {
     slug: 'website-cost-sikar-small-business',
     category: 'Web Development',
     path: '/insights/website-cost-sikar-small-business/',
@@ -304,7 +658,7 @@ export const INSIGHTS = [
       },
     ],
     relatedServices: ['ai-automation', 'web-development', 'custom-software'],
-    relatedInsights: ['website-cost-sikar-small-business', 'local-seo-checklist-sikar-businesses'],
+    relatedInsights: ['choose-website-development-company-sikar', 'local-seo-checklist-sikar-businesses'],
     ctaTitle: 'Have a repetitive task your team dreads?',
     ctaText: `Describe how it works today. We will tell you honestly whether a chatbot or another automation is worth building.`,
   },
@@ -443,7 +797,7 @@ export const INSIGHTS = [
       },
     ],
     relatedServices: ['digital-marketing', 'web-development'],
-    relatedInsights: ['website-cost-sikar-small-business', 'ai-chatbots-small-business-guide'],
+    relatedInsights: ['choose-website-development-company-sikar', 'website-cost-sikar-small-business'],
     ctaTitle: 'Want more local customers to find your business?',
     ctaText: `Tell us about your business and where your customers come from today. We will suggest a focused starting point for local SEO.`,
   },

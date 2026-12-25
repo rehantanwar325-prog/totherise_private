@@ -1,8 +1,9 @@
 import { SITE, pathForService } from '../content/site.js';
 import { SERVICES } from '../content/services.js';
 import { INSIGHTS, articleWordCount, articleReadingMinutes } from '../content/insights.js';
+import { SIKAR_FAQS } from '../content/sikarFaqs.js';
 
-export const CONTENT_UPDATED = '2026-12-24';
+export const CONTENT_UPDATED = '2026-12-25';
 export const HOME_TITLE = 'Totherise | Web Development, AI & Digital Marketing';
 export const HOME_DESCRIPTION =
   'Totherise is a digital agency in Sikar, Rajasthan. We build websites, mobile apps, AI automation and digital marketing that help businesses grow.';
@@ -241,6 +242,19 @@ function crumbsNode(route, pageUrl) {
   };
 }
 
+function faqNode(faqs, pageUrl) {
+  if (!faqs || faqs.length === 0) return null;
+  return {
+    '@type': 'FAQPage',
+    '@id': `${pageUrl}#faq`,
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: { '@type': 'Answer', text: faq.a },
+    })),
+  };
+}
+
 export function buildSchema(route) {
   if (route.noindex) return null;
 
@@ -337,6 +351,8 @@ export function buildSchema(route) {
         timeRequired: `PT${articleReadingMinutes(article)}M`,
       });
       webPage.mainEntity = { '@id': `${url}#article` };
+      const faq = faqNode(article.faqs, url);
+      if (faq) graph.push(faq);
     }
   }
 
@@ -366,10 +382,13 @@ export function buildSchema(route) {
           })),
         },
       });
+      const faq = faqNode(service.faqs, url);
+      if (faq) graph.push(faq);
     }
   }
 
   if (route.kind === 'local') {
+    webPage.mainEntity = { '@id': `${url}#service` };
     graph.push({
       '@type': 'Service',
       '@id': `${url}#service`,
@@ -400,6 +419,7 @@ export function buildSchema(route) {
         })),
       },
     });
+    graph.push(faqNode(SIKAR_FAQS, url));
   }
 
   return {

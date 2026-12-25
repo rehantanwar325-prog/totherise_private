@@ -14,9 +14,9 @@ const RELATED = {
 };
 
 const RELATED_INSIGHTS = {
-  'web-development': ['website-cost-sikar-small-business', 'local-seo-checklist-sikar-businesses'],
+  'web-development': ['choose-website-development-company-sikar', 'website-cost-sikar-small-business', 'website-redesign-checklist-small-business'],
   'ai-automation': ['ai-chatbots-small-business-guide', 'website-cost-sikar-small-business'],
-  'digital-marketing': ['local-seo-checklist-sikar-businesses', 'website-cost-sikar-small-business'],
+  'digital-marketing': ['local-seo-checklist-sikar-businesses', 'choose-website-development-company-sikar', 'website-cost-sikar-small-business'],
   'app-development': ['ai-chatbots-small-business-guide'],
   'custom-software': ['ai-chatbots-small-business-guide'],
 };
@@ -216,6 +216,11 @@ export default function ServicePage({ service }) {
             <p className="article-more">
               <a className="pg-inline-link" href="/insights/">View all insights <span aria-hidden="true">&rarr;</span></a>
             </p>
+            {service.slug === 'web-development' && (
+              <p className="article-more">
+                <a className="pg-inline-link" href="/web-development-company-sikar/">Best website development company in Sikar <span aria-hidden="true">&rarr;</span></a>
+              </p>
+            )}
           </div>
         </section>
       )}
